@@ -1,0 +1,44 @@
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#myButton{
+    font-size: 2.5em;
+    padding: 6px 24px;
+    height: 65px;
+    line-height: 1;
+    border-radius: 9999px;
+
+    border: 2px solid rgb(179, 4, 4);
+    background: rgb(243, 95, 95);
+    color: white;
+
+    cursor: pointer;
+    transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.15s ease;
+}
+
+#myButton:hover{
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    border-color: transparent;
+    box-shadow: 0 10px 25px rgba(238, 9, 121, 0.4);
+    transform: translateY(-2px);
+}
+
+#myButton:active{
+    transform: scale(0.96);
+}
+
+#label{
+    font-size: 4rem;
+    font-weight: bold;
+    color: rgb(179, 4, 4); 
+}
